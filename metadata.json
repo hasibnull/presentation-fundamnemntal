@@ -1,0 +1,6 @@
+{
+  "name": "Machine Learning — From Data to Prediction",
+  "description": "An interactive 3D keynote presentation on Machine Learning basics, exploring how machines learn patterns from data to make predictions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
