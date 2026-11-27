@@ -1,8 +1,11 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { RobotHeroVisual } from './RobotHeroVisual';
 import { HomeBinaryAtmosphere } from './HomeBinaryAtmosphere';
-import mIntegratedImg from '../../assets/m-integrated.png';
-import gIntegratedImg from '../../assets/g-integrated.png';
+
+const mIntegratedImg =
+  'https://res.cloudinary.com/dfse8lyl6/image/upload/v1795792612/m_rrlidk.png';
+const gIntegratedImg =
+  'https://res.cloudinary.com/dfse8lyl6/image/upload/v1795792873/Futuristic_Neon_Mechanical_G_Logo_ktjfcr.png';
 
 interface TitleSequenceScreenProps {
   onEnterPresentation: () => void;
